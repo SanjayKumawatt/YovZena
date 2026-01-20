@@ -44,7 +44,7 @@ const TechStack = () => {
               </div>
               <div className="p-4 bg-gray-800 rounded-lg border border-gray-700">
                 <div className="text-[#4F46E5] font-semibold mb-2">DevOps</div>
-                <div className="text-gray-300">Docker, AWS, CI/CD Pipelines</div>
+                <div className="text-gray-300">Docker, CI/CD Pipelines</div>
               </div>
             </div>
 

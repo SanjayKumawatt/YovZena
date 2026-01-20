@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import logo from "../assets/logo.png"
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -26,7 +27,8 @@ const Header = () => {
           
           {/* Logo Section */}
           <div className="flex-shrink-0 flex items-center">
-            <Link to="/" className="text-3xl font-extrabold text-black tracking-tight">
+            <Link to="/" className="text-3xl flex items-center font-extrabold text-black tracking-tight">
+            <img src={logo} className='h-14' alt="" />
               YOVZENA<span className="text-[#4F46E5]">.</span>
             </Link>
           </div>
@@ -55,21 +57,6 @@ const Header = () => {
               </motion.div>
             ))}
           </nav>
-
-          {/* Right Side - Client Login Button */}
-          <div className="hidden md:flex items-center">
-            <motion.div
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-            >
-              <Link 
-                to="/login" 
-                className="bg-[#4F46E5] hover:bg-[#4338ca] text-white px-6 py-2.5 rounded-full font-medium text-[15px] shadow-md hover:shadow-lg transition-all"
-              >
-                Client Login
-              </Link>
-            </motion.div>
-          </div>
 
           {/* Mobile Menu Button */}
           <div className="md:hidden flex items-center">

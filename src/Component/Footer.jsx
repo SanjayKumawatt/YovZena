@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, MapPin, Linkedin, Twitter, Github, Globe } from 'lucide-react';
+import logo from "../assets/logo.png"
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -13,7 +14,8 @@ const Footer = () => {
           
           {/* Column 1: Brand & Contact Info */}
           <div className="space-y-6">
-            <Link to="/" className="text-2xl font-extrabold text-white tracking-tight">
+            <Link to="/" className="flex items-center text-2xl font-extrabold text-white tracking-tight">
+            <img src={logo} className='h-14' alt="" />
               YOVZENA<span className="text-[#4F46E5]">.</span>
             </Link>
             <p className="text-sm text-gray-400 leading-relaxed">
@@ -87,10 +89,7 @@ const Footer = () => {
           <p className="text-sm text-gray-500">
             &copy; {currentYear} Yovzena Technology Private Limited. All rights reserved.
           </p>
-          <div className="mt-4 md:mt-0 flex items-center space-x-2 text-sm text-gray-600">
-            <Globe size={14} />
-            <span>Made in India, for the World.</span>
-          </div>
+          
         </div>
       </div>
     </footer>

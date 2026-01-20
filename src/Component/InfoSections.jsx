@@ -25,61 +25,7 @@ const InfoSections = () => {
   return (
     <div className="w-full">
       
-      {/* SECTION 1: OUR IMPACT (Dark Theme to match Hero) */}
-      <section className="bg-gray-900 py-20 border-t border-gray-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div 
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-100px" }}
-            variants={staggerContainer}
-            className="text-center mb-12"
-          >
-            <motion.span variants={fadeInUp} className="text-[#4F46E5] font-bold tracking-wide uppercase text-sm">
-              Our Track Record
-            </motion.span>
-            <motion.h2 variants={fadeInUp} className="mt-2 text-3xl font-extrabold text-white sm:text-4xl">
-              Our Impact
-            </motion.h2>
-          </motion.div>
-
-          <motion.div 
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            variants={staggerContainer}
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center"
-          >
-            {/* Stat Item 1 */}
-            <motion.div variants={fadeInUp} className="p-6 bg-gray-800 rounded-2xl border border-gray-700 hover:border-[#4F46E5] transition-colors group">
-              <Layers className="mx-auto h-10 w-10 text-[#4F46E5] mb-4 group-hover:scale-110 transition-transform" />
-              <div className="text-4xl font-bold text-white mb-2">15+</div>
-              <div className="text-gray-400 font-medium">Products & Platforms Delivered</div>
-            </motion.div>
-
-            {/* Stat Item 2 */}
-            <motion.div variants={fadeInUp} className="p-6 bg-gray-800 rounded-2xl border border-gray-700 hover:border-[#4F46E5] transition-colors group">
-              <Users className="mx-auto h-10 w-10 text-[#4F46E5] mb-4 group-hover:scale-110 transition-transform" />
-              <div className="text-4xl font-bold text-white mb-2">10+</div>
-              <div className="text-gray-400 font-medium">Active Product Partners</div>
-            </motion.div>
-
-            {/* Stat Item 3 */}
-            <motion.div variants={fadeInUp} className="p-6 bg-gray-800 rounded-2xl border border-gray-700 hover:border-[#4F46E5] transition-colors group">
-              <Code2 className="mx-auto h-10 w-10 text-[#4F46E5] mb-4 group-hover:scale-110 transition-transform" />
-              <div className="text-4xl font-bold text-white mb-2">1.5M+</div>
-              <div className="text-gray-400 font-medium">Lines of Production Code</div>
-            </motion.div>
-
-            {/* Stat Item 4 */}
-            <motion.div variants={fadeInUp} className="p-6 bg-gray-800 rounded-2xl border border-gray-700 hover:border-[#4F46E5] transition-colors group">
-              <Activity className="mx-auto h-10 w-10 text-[#4F46E5] mb-4 group-hover:scale-110 transition-transform" />
-              <div className="text-4xl font-bold text-white mb-2">99.9%</div>
-              <div className="text-gray-400 font-medium">Platform Reliability</div>
-            </motion.div>
-          </motion.div>
-        </div>
-      </section>
+      
 
       {/* SECTION 2: THE CHALLENGE WE SOLVE (White Theme) */}
       <section className="bg-white py-24">
@@ -169,7 +115,7 @@ const InfoSections = () => {
               Our Engineering Philosophy
             </h2>
             <p className="text-xl text-gray-600">
-              We don’t just write code — we engineer business-ready systems.
+              We don’t just write code - we engineer business-ready systems.
             </p>
           </motion.div>
 

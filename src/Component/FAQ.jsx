@@ -15,10 +15,7 @@ const faqs = [
     question: "What is your pricing model?",
     answer: "We offer both Fixed-Cost project-based pricing (for well-defined scopes like MVPs) and dedicated Engineering Retainers (monthly) for long-term development and scaling. Check our Pricing section for starter packages."
   },
-  {
-    question: "Which technologies do you use?",
-    answer: "We are experts in the modern Javascript ecosystem. Our core stack includes React.js, Next.js for frontend; Node.js, Express for backend; and PostgreSQL/MongoDB for databases. We deploy on AWS/Google Cloud using Docker."
-  },
+  
   {
     question: "Do you provide support after the product launch?",
     answer: "Yes, every project comes with a standard 30-day free support period for bug fixes. After that, we offer Annual Maintenance Contracts (AMC) or Retainer plans for ongoing updates, security patches, and new feature additions."
