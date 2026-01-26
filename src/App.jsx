@@ -28,7 +28,7 @@ const App = () => {
           element:<About/>
         },
         {
-          path:"/services",
+          path:"/offering",
           element:<ServicesPage/>
         },
         {

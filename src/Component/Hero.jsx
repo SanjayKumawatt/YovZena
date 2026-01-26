@@ -26,7 +26,7 @@ const Hero = () => {
   };
 
   return (
-    <div className="relative w-full min-h-[90vh] flex items-center justify-center overflow-hidden bg-gray-900">
+    <div className="relative pt-5 w-full min-h-[90vh] flex items-center justify-center overflow-hidden bg-gray-900">
       
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
@@ -107,10 +107,10 @@ const Hero = () => {
 
             {/* Secondary Button -> Services Page */}
             <Link 
-              to="/services" 
+              to="/offering" 
               className="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-gray-900 transition-all duration-200 bg-white rounded-full hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-200"
             >
-              Explore Services
+               Offerings
             </Link>
           </motion.div>
 
